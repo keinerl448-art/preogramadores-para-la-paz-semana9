@@ -1,0 +1,6 @@
+​¿Qué ocurre al ejecutar node server.js?: El servidor inicia y queda esperando peticiones del usuario en el puerto 3000.
+
+​¿Qué mensaje aparece en la terminal?: "Servidor ejecutándose en puerto 3000".
+
+​¿Qué sucede al visitar la ruta /estado?: El navegador responde mostrando un objeto JSON con la información: {"estado": "Servidor 
+funcionando", "servicio": "API comunitaria"}.

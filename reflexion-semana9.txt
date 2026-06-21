@@ -1,0 +1,7 @@
+Es fundamental que las plataformas tecnológicas que usamos las comunidades funcionen de manera estable y segura, porque de ellas depende 
+la continuidad de nuestros proyectos y la confianza de todos los participantes. Si un servidor falla constantemente, se interrumpe la 
+colaboración y se pierde información valiosa, lo cual frena el desarrollo de las actividades comunitarias. Además, la seguridad es un 
+pilar indispensable para proteger los datos compartidos, garantizando que la plataforma no sea vulnerable a errores o ataques externos. 
+Al aprender sobre servidores, puertos y logs, comprendo que mantener un entorno digital bien documentado y monitoreado no es solo una 
+tarea técnica, sino una responsabilidad ética para asegurar que la tecnología sea una herramienta confiable, inclusiva y resistente para 
+nuestra comunidad.

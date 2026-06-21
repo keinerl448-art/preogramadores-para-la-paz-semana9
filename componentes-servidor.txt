@@ -1,0 +1,14 @@
+Sistema operativo: Es la plataforma base que gestiona los recursos del hardware y permite que Node.js pueda ejecutarse. Sin él, el 
+servidor no tendría cómo comunicarse con la computadora.
+
+​Node.js: Es el entorno de ejecución que permite que el código JavaScript se ejecute en el servidor. Actúa como el motor que traduce 
+nuestro código para que sea funcional.
+
+​Aplicación server.js: Es el archivo que contiene la lógica de nuestro programa. Aquí definimos qué rutas existen y qué respuesta debe 
+enviar el servidor cuando alguien entra.
+
+​Puerto: Es el canal de comunicación identificado con un número (como el 3000) por donde el servidor escucha las conexiones. Permite que 
+las solicitudes lleguen al lugar correcto.
+
+​Logs: Son los registros de eventos que vemos en la terminal. Son fundamentales para monitorear que todo funcione bien y para registrar 
+errores si algo falla durante la ejecución.
